@@ -111,8 +111,8 @@ A collection of command-line applications built with the MVC architecture:
 
 ## 💼 Work Background
 
-- **Barista**, Starbucks, [Store Location] (Apr 2024 – Mar 2025)
-- **Forklift Helper**, Indogrosir, [City] (Sep 2020 – Feb 2024)
+- **Barista**, Starbucks, WTC Batanghari (Apr 2024 – Mar 2025)
+- **Forklift Helper**, Indogrosir, Jambi (Sep 2020 – Feb 2024)
 
 ---
 
@@ -120,7 +120,6 @@ A collection of command-line applications built with the MVC architecture:
 
 - 💼 LinkedIn: [linkedin.com/in/USERNAME](www.linkedin.com/in/renaldino-61880b1b6)
 - 📧 Email: [your.email@example.com](mailto:renaldino03@gmail.com)
-- 🌐 Portfolio: *coming soon*
 
 ---
 
