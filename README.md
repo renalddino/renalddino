@@ -118,8 +118,8 @@ A collection of command-line applications built with the MVC architecture:
 
 ## 🔗 Links
 
-- 💼 LinkedIn: [linkedin.com/in/USERNAME](www.linkedin.com/in/renaldino-61880b1b6)
-- 📧 Email: [your.email@example.com](mailto:renaldino03@gmail.com)
+- 💼 LinkedIn: [renaldino](www.linkedin.com/in/renaldino-61880b1b6)
+- 📧 Email: [renaldino03@gmail.com](mailto:renaldino03@gmail.com)
 
 ---
 
