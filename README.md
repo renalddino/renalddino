@@ -1,4 +1,4 @@
-# Hi, I'm Dino [Full Name] 👋
+# Hi, I'm Dino (Renaldino) 👋
 
 **Aspiring Full Stack JavaScript Developer** | Node.js | Sequelize | Hacktiv8 Bootcamp
 📍 South Jakarta, Indonesia &nbsp;|&nbsp; 🎯 Open to Junior Backend, Full Stack, and Web Developer roles
